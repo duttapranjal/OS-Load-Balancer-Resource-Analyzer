@@ -1,0 +1,15 @@
+Category,Algorithm,Metric,Value
+CPU Scheduling,FCFS,Average Waiting Time,7.0
+CPU Scheduling,FCFS,Average Turnaround Time,12.0
+CPU Scheduling,SJF,Average Waiting Time,6.5
+CPU Scheduling,SJF,Average Turnaround Time,11.5
+CPU Scheduling,Round Robin,Average Waiting Time,8.75
+CPU Scheduling,Round Robin,Average Turnaround Time,13.75
+Memory Management,First Fit,Utilization,43.588235294117645
+Memory Management,First Fit,Failed Processes,1
+Memory Management,Best Fit,Utilization,68.64705882352942
+Memory Management,Best Fit,Failed Processes,0
+Disk Scheduling,FCFS,Total Head Movement,640
+Disk Scheduling,FCFS,Average Head Movement,80.0
+Disk Scheduling,SSTF,Total Head Movement,236
+Disk Scheduling,SSTF,Average Head Movement,29.5

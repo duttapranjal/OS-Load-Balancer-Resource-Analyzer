@@ -1,0 +1,50 @@
+{
+    "cpu_scheduling": {
+        "FCFS": {
+            "average_waiting_time": 7.0,
+            "average_turnaround_time": 12.0
+        },
+        "SJF": {
+            "average_waiting_time": 6.5,
+            "average_turnaround_time": 11.5
+        },
+        "Round Robin": {
+            "average_waiting_time": 8.75,
+            "average_turnaround_time": 13.75
+        }
+    },
+    "memory_management": {
+        "First Fit": {
+            "utilization": 43.588235294117645,
+            "failed_processes": 1
+        },
+        "Best Fit": {
+            "utilization": 68.64705882352942,
+            "failed_processes": 0
+        }
+    },
+    "disk_scheduling": {
+        "FCFS": {
+            "total_movement": 640,
+            "average_movement": 80.0
+        },
+        "SSTF": {
+            "total_movement": 236,
+            "average_movement": 29.5
+        }
+    },
+    "recommended_algorithms": {
+        "cpu": {
+            "algorithm": "SJF",
+            "waiting_time": 6.5
+        },
+        "memory": {
+            "algorithm": "Best Fit",
+            "utilization": 68.64705882352942
+        },
+        "disk": {
+            "algorithm": "SSTF",
+            "movement": 236
+        }
+    }
+}
